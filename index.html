@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Pak Uman</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="lock-scroll"
+    data-bs-spy="scroll"
+    data-bs-target="#navbar"
+    data-bs-offset="100"
+    tabindex="0"
+  >
+    <div class="night-sky">
+      <!-- Shooting stars generated with CSS -->
+      <span class="shooting-star"></span>
+      <span class="shooting-star"></span>
+      <span class="shooting-star"></span>
+      <span class="shooting-star"></span>
+      <span class="shooting-star"></span>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-white">
+            <span class="badge bg-primary px-3 py-2">Mohamad Khaeruman</span>
+            <h1 class="display-4 fw-bold mt-3">
+              Hello, Saya Khaeruman <br /><span class="text-info"
+                >Saya Guru Matematika SMP</span
+              >
+            </h1>
+            <p class="mt-3 text-light">
+              "Keberhasilan bukanlah milik orang yang pintar. Keberhasilan
+              adalah milik mereka yang senantiasa berusaha."
+            </p>
+
+            <div class="mt-4">
+              <a id="btn-kepoin" class="btn btn-primary me-2">Yuk Kepoin!</a>
+              <a
+                target="_blank"
+                href="https://www.instagram.com/mohamad_khaeruman13?igsh=OGRyZmNrZ2s0ajY1"
+                class="text-white fs-4 me-3"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a
+                target="_blank"
+                href="https://www.facebook.com/mohamad.khaeruman.3"
+                class="text-white fs-4 me-3"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                target="_blank"
+                href="https://www.tiktok.com/@mohamad.khaeruman?_r=1&_t=ZS-91YX3O1IaJT"
+                class="text-white fs-4"
+                ><i class="bi bi-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-6 text-center">
+            <img
+              src="image1.jpg"
+              class="img-fluid rounded shadow-lg"
+              alt="Photo"
+              width="300"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVBAR -->
+    <nav
+      id="navbar"
+      class="navbar navbar-expand-lg navbar-dark bg-dark py-3 sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">Uman.</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Pendidikan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Proyek</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-primary ms-3" href="https://wa.me/6282314191369"
+                >Hubungi Saya</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-5 text-center">
+            <img
+              src="image2.jpg"
+              class="img-fluid rounded shadow-lg"
+              alt=""
+              width="300"
+            />
+          </div>
+
+          <div class="col-md-7 text-white">
+            <h3 class="text-info">TENTANG SAYA</h3>
+            <h2 class="fw-bold">Saya adalah seorang guru</h2>
+            <p class="mt-3">
+              Guru yang berdedikasi tinggi di dunia pendidikan. Saat ini saya
+              sedang mengampu mata pelajaran matematika di jenjang SMP. Saya
+              memilih menjadi guru karena pendidikan adalah jalan untuk mengubah
+              kehidupan. Dengan mengajar, saya tidak hanya membantu siswa
+              memahami pelajaran, tetapi juga membentuk karakter, menumbuhkan
+              keberanian, dan menginspirasi mereka untuk bermimpi lebih tinggi.
+              <br />
+              Saya memilih profesi ini karena menjadi guru memberi arti pada
+              setiap usaha saya. Di balik setiap penjelasan, setiap dorongan
+              kecil, dan setiap langkah yang saya ambil di kelas, saya tahu saya
+              sedang menanam sesuatu yang suatu hari akan tumbuh dan memberikan
+              manfaat bagi banyak orang.
+            </p>
+
+            <!-- Button trigger modal -->
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal"
+            >
+              Pengalaman Mengajar
+            </button>
+
+            <!-- Modal -->
+            <div
+              class="modal fade text-dark"
+              id="exampleModal"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div
+                class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable"
+              >
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">
+                      Pengalaman Mengajar
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        Mengajar di SMAN 5 Jakarta dalam rangka PPL
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar privat siswa SMA Diponegoro Jakarta
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar privat siswa SMA Al Azhar
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar Privat siswa SMP Al Azhar
+                      </li>
+                      <li class="list-group-item">Mengajar bimbel gama UI</li>
+                      <li class="list-group-item">
+                        Mengajar bimbel genza education
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar bimbel estudiar education
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar privat siswa SMP Hawarie Quranic Homeschooling
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar privat siswa SMAIT Cordova 3
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar di SDN Lubang Buaya 01
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar sebagai asisten laboratorium pemrograman
+                        komputer
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar sebagai asisten laboratorium fisika komputasi
+                      </li>
+                      <li class="list-group-item">
+                        Mengajar di SMPIT Latansa Cendekia
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="modal-footer">
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-bs-dismiss="modal"
+                    >
+                      Close
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-5 bg-dark">
+      <div class="container">
+        <h5 class="text-info">Pendidikan Saya</h5>
+        <h2 class="fw-bold text-white">Perjalanan Pendidikan</h2>
+
+        <div class="row mt-4">
+          <p class="d-grid gap-2">
+            <button
+              class="btn btn-primary text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pendidikan1"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <i class="bi bi-plus"></i> Sekolah Dasar
+            </button>
+          </p>
+          <div class="collapse mb-4" id="pendidikan1">
+            <div class="card card-body">
+              <div class="article-wrapper">
+                <h1>Kisah Hidupku di Masa Sekolah Dasar</h1>
+
+                <p>
+                  Masa sekolah dasarku adalah masa ketika banyak hal penting
+                  dalam hidup mulai terbentuk. Sejak kecil, aku dikenal sebagai
+                  anak yang rajin, terutama dalam pelajaran matematika. Setiap
+                  guru yang mengajar seolah sudah tahu bahwa aku adalah murid
+                  yang selalu berusaha menyelesaikan soal dengan cepat dan rapi.
+                  Banyak teman sering bertanya kepadaku ketika mereka tidak
+                  mengerti, dan itu membuatku semakin semangat untuk belajar.
+                </p>
+
+                <div class="highlight">
+                  <p>
+                    Sebelum aku benar-benar memahami banyak hal di sekolah, ada
+                    satu kenangan yang sampai sekarang selalu membuatku
+                    tersenyum. Saat itu aku baru bisa membaca lancar, dan guru
+                    memberikan hadiah uang sebagai bentuk apresiasi. Meski
+                    jumlahnya tidak besar, itu terasa sangat istimewa.
+                  </p>
+                </div>
+
+                <p>
+                  Namun, tidak semua kenangan masa SD begitu menyenangkan. Ada
+                  satu hari yang membuatku menangis sejadi-jadinya: hari ketika
+                  aku harus disuntik cacar. Walaupun guru dan petugas kesehatan
+                  sudah berusaha menenangkan, aku tetap ketakutan. Air mataku
+                  tumpah bahkan sebelum jarumnya menyentuh kulit. Meski begitu,
+                  setelah selesai, ada rasa lega luar biasa, seolah aku telah
+                  menaklukkan ketakutan terbesar.
+                </p>
+
+                <p>
+                  Selain aktif belajar di kelas, aku juga pernah mengikuti
+                  beberapa lomba. Pernah suatu kali aku diminta tampil dalam
+                  sebuah ajang perlombaan oleh sekolah. Namun karena kemampuan
+                  yang masih terbatas dan rasa percaya diri yang belum kuat,
+                  penampilanku tidak berjalan seperti yang kuharapkan. Aku
+                  kalah. Semangatku sempat turun, tapi pengalaman itu membuatku
+                  belajar bahwa keberanian tidak muncul begitu saja; ia tumbuh
+                  dari proses mencoba.
+                </p>
+
+                <p>
+                  Aku juga pernah ikut lomba cerdas cermat. Sayangnya, saat itu
+                  aku belum siap. Tidak ada latihan khusus, dan aku hanya
+                  mengandalkan apa yang kuingat dari pelajaran sehari-hari.
+                  Tidak heran, aku dan timku harus menerima kekalahan lagi.
+                  Meski begitu, kegagalan itu justru menanamkan satu pelajaran
+                  penting: persiapan adalah kunci.
+                </p>
+
+                <p>
+                  Walaupun beberapa perlombaan tidak berakhir sesuai keinginan,
+                  perjuanganku tidak sia-sia. Ketika tiba saatnya ujian nasional
+                  dan ujian sekolah, aku berhasil menjadi salah satu siswa
+                  dengan peringkat terbaik. Semua kerja keras, semua malam
+                  belajar, semua kegagalan dalam lomba, semuanya seperti menjadi
+                  tangga yang membawaku mencapai hasil itu.
+                </p>
+
+                <p>
+                  Masa sekolah dasar mungkin penuh tawa, tangis, dan kegagalan,
+                  tetapi di situlah fondasi diriku terbentuk. Dari anak yang
+                  rajin, yang pernah takut disuntik, yang kalah berkali-kali,
+                  aku belajar bahwa setiap langkah kecil di masa itu membentuk
+                  siapa diriku sekarang.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="d-grid gap-2">
+            <button
+              class="btn btn-primary text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pendidikan2"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <i class="bi bi-plus"></i> Sekolah Menengah Pertama
+            </button>
+          </p>
+          <div class="collapse mb-2" id="pendidikan2">
+            <div class="card card-body">
+              <div class="article-wrapper">
+                <h1>Kisah Hidupku di Masa Sekolah Menengah Pertama</h1>
+
+                <p>
+                  Memasuki masa SMP adalah masa transisi yang cukup besar dalam
+                  hidupku. Saat pertama kali masuk, aku dikenal sebagai anak
+                  yang pendiam, sulit berbaur, dan tidak mudah memulai
+                  percakapan dengan orang baru. Lingkungan yang lebih besar dan
+                  teman-teman baru membuatku merasa canggung untuk
+                  bersosialisasi.
+                </p>
+
+                <div class="highlight">
+                  <p>
+                    Di awal-awal masa SMP, aku pernah mengalami perundungan
+                    secara verbal. Beberapa teman mengejek fisikku dan kadang
+                    melontarkan kata-kata yang menyakitkan. Meski tidak
+                    meninggalkan bekas secara fisik, perasaan sedih dan minder
+                    sempat membuatku terpuruk.
+                  </p>
+                </div>
+
+                <p>
+                  Namun, meski keadaan itu berat, aku tidak berhenti belajar.
+                  Justru dari situlah aku mulai membangun tekad baru:
+                  membuktikan bahwa nilai diriku tidak bergantung pada kata-kata
+                  orang lain. Aku memilih fokus pada pelajaran, menghabiskan
+                  lebih banyak waktu memahami materi, dan terus berusaha
+                  mengejar hasil terbaik.
+                </p>
+
+                <div class="achievement">
+                  <p>
+                    Perjuanganku mulai terlihat. Di kelas, aku mampu meraih
+                    peringkat pertama. Bahkan saat kelas 9, aku berhasil menjadi
+                    peringkat terbaik 3 satu sekolah. Setiap pencapaian itu
+                    menjadi bukti bahwa kerja keras dan ketekunan bisa
+                    mengalahkan rasa minder dan luka dari masa lalu.
+                  </p>
+                </div>
+
+                <p>
+                  Aku juga pernah mengikuti berbagai ajang perlombaan akademik.
+                  Meski belum berhasil meraih kemenangan, pengalaman itu sangat
+                  berarti bagiku. Dari perlombaan tersebut aku belajar banyak
+                  hal: keberanian tampil, persiapan mental, dan pentingnya
+                  percaya pada kemampuan diri sendiri.
+                </p>
+
+                <p>
+                  Masa SMP mungkin dimulai dengan kesulitan, perundungan, dan
+                  rasa tidak percaya diri, tetapi masa itu juga membentuk
+                  ketangguhan dalam diriku. Dari anak yang pendiam, aku belajar
+                  bangkit dan membuktikan kemampuan. Kini aku melihat kembali
+                  masa itu dengan rasa syukur, karena semua pengalaman itulah
+                  yang membentuk siapa diriku hari ini.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="d-grid gap-2">
+            <button
+              class="btn btn-primary text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pendidikan3"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <i class="bi bi-plus"></i> Sekolah Menengah Atas
+            </button>
+          </p>
+          <div class="collapse mb-2" id="pendidikan3">
+            <div class="card card-body">
+              <div class="article-wrapper">
+                <h1>Kisah Hidupku di Masa Sekolah Menengah Atas</h1>
+
+                <p>
+                  Masa SMA adalah masa yang penuh perubahan, tantangan, dan juga
+                  pengalaman baru yang membuatku semakin matang. Setiap hari aku
+                  berangkat sekolah menggunakan sepeda, meskipun jarak dari
+                  rumahku cukup jauh. Perjalanan panjang itu terkadang
+                  melelahkan, tetapi justru di situlah aku belajar tentang
+                  disiplin, kemandirian, dan keteguhan hati.
+                </p>
+
+                <div class="highlight">
+                  <p>
+                    Salah satu pengalaman penting di masa SMA adalah ketika aku
+                    dipercaya menjadi ketua sebuah organisasi. Jabatan itu tidak
+                    hanya memberiku tanggung jawab lebih besar, tetapi juga
+                    mengajarkanku keberanian untuk tampil di depan banyak orang.
+                    Untuk pertama kalinya aku menyampaikan sambutan dalam sebuah
+                    acara sekolah, dan dari pengalaman itu aku mulai terbiasa
+                    berbicara di hadapan umum.
+                  </p>
+                </div>
+
+                <p>
+                  Selain aktif dalam organisasi, aku juga tetap fokus pada
+                  akademik. Meski jadwal padat dan sering kelelahan setelah
+                  pulang sekolah, aku berusaha menjaga prestasi sebaik mungkin.
+                  Pelajaran yang semakin sulit tidak menjadi alasan untuk
+                  menyerah.
+                </p>
+
+                <div class="achievement">
+                  <p>
+                    Usaha itu terbayar. Aku berhasil meraih peringkat terbaik di
+                    kelas, bahkan termasuk salah satu siswa dengan prestasi
+                    unggulan di sekolah. Setiap hasil itu menjadi pengingat
+                    bahwa kerja keras dan kedisiplinan selalu membawa kebaikan.
+                  </p>
+                </div>
+
+                <p>
+                  Masa SMA mengajarkanku banyak hal: tentang tanggung jawab,
+                  keberanian, kepemimpinan, dan ketekunan. Dari perjalanan jauh
+                  dengan sepeda hingga berdiri di depan banyak orang membawa
+                  sambutan, semua pengalaman itu membentuk versi diriku yang
+                  lebih percaya diri dan lebih dewasa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="d-grid gap-2">
+            <button
+              class="btn btn-primary text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pendidikan4"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <i class="bi bi-plus"></i> Perguruan Tinggi
+            </button>
+          </p>
+          <div class="collapse mb-2" id="pendidikan4">
+            <div class="card card-body">
+              <div class="article-wrapper">
+                <h2 class="text-center mb-4">Masa Perguruan Tinggi</h2>
+                <p>
+                  Memasuki masa perguruan tinggi merupakan langkah besar dalam
+                  hidup saya. Saya memutuskan untuk merantau ke luar kota demi
+                  menempuh pendidikan sarjana di
+                  <strong>Universitas Negeri Jakarta</strong>, mengambil program
+                  studi <strong>Pendidikan Fisika</strong>. Ini adalah
+                  perjalanan penuh harapan, tekad, dan semangat untuk membangun
+                  masa depan.
+                </p>
+
+                <p>
+                  Namun, beberapa bulan setelah perkuliahan dimulai, kabar duka
+                  datang. Ayah saya berpulang ke rahmatullah. Kehilangan ini
+                  menjadi pukulan yang sangat berat, membuat hari-hari terasa
+                  lebih sunyi dan penuh perjuangan. Meskipun begitu, saya
+                  memilih untuk tetap melanjutkan langkah. Saya percaya bahwa
+                  ayah ingin melihat saya menyelesaikan pendidikan dengan baik.
+                </p>
+
+                <p class="highlight">
+                  Di kampus, saya bertemu teman-teman seperjuangan yang sangat
+                  mendukung. Dari merekalah saya banyak belajar tentang
+                  ketekunan, kebersamaan, dan arti perjuangan. Selain itu,
+                  beberapa dosen memberikan inspirasi besar, terutama pada mata
+                  kuliah <strong>pemrograman komputer</strong>. Dari sanalah
+                  ketertarikan saya terhadap dunia pemrograman tumbuh, hingga
+                  akhirnya menjadi hobi yang terus saya tekuni sampai sekarang.
+                </p>
+
+                <p>
+                  Masa perguruan tinggi bukan hanya tentang memperoleh gelar,
+                  tetapi juga tentang perjalanan menemukan diri sendiri, belajar
+                  bangkit dari kehilangan, dan membuka jalan menuju masa depan
+                  yang lebih baik.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p class="d-grid gap-2">
+            <button
+              class="btn btn-primary text-start"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pendidikan5"
+              aria-expanded="false"
+              aria-controls="collapseExample"
+            >
+              <i class="bi bi-plus"></i> Pendidikan Profesi Guru
+            </button>
+          </p>
+          <div class="collapse mb-2" id="pendidikan5">
+            <div class="card card-body">
+              <div class="article-wrapper">
+                <h2 class="text-center mb-4">Masa Pendidikan Profesi Guru</h2>
+                <p>
+                  Memasuki masa
+                  <strong>Pendidikan Profesi Guru (PPG)</strong> menjadi babak
+                  baru dalam perjalanan hidup saya. Pada tahap ini, saya pertama
+                  kali mendapat kesempatan untuk langsung mengajar siswa sekolah
+                  dasar, sesuai dengan jurusan yang saya ambil, yaitu
+                  <strong>PGSD</strong>. Pengalaman ini membuka mata saya bahwa
+                  mengajar anak SD membutuhkan energi yang besar, keceriaan yang
+                  konsisten, serta kreativitas agar siswa mau terlibat dan
+                  tertarik dalam pembelajaran.
+                </p>
+
+                <p class="highlight">
+                  Karena latar belakang sarjana saya adalah
+                  <strong>Pendidikan Fisika</strong>, saya sebelumnya tidak
+                  mempelajari secara mendalam bagaimana cara menangani siswa SD.
+                  Maka dari itu, masa PPG menjadi proses belajar yang sangat
+                  berharga—mulai dari mengondisikan kelas, memahami karakter
+                  siswa, hingga menciptakan suasana belajar yang menyenangkan
+                  dan efektif.
+                </p>
+
+                <p>
+                  Selama mengikuti PPG, saya juga hidup merantau dan harus
+                  memenuhi kebutuhan hidup sendiri. Terkadang ada bantuan dari
+                  saudara, namun sebagian besar saya harus mandiri. Saya belajar
+                  sambil bekerja, meskipun itu membuat perjalanan ini penuh
+                  tantangan. Namun, dengan tekad dan usaha yang kuat, akhirnya
+                  saya dapat menyelesaikan PPG ini dengan baik.
+                </p>
+
+                <p>
+                  Semua pengalaman tersebut menjadi bagian yang sangat berkesan
+                  dalam hidup saya. PPG bukan hanya mengajarkan saya tentang
+                  pedagogi, tetapi juga tentang kemandirian, tanggung jawab, dan
+                  kedewasaan. Ini adalah pengalaman luar biasa yang membentuk
+                  diri saya sebagai seorang pendidik.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h5 class="text-info">Proyek</h5>
+        <h2 class="fw-bold text-white">Hasil Karya</h2>
+
+        <div class="row mt-4">
+          <div class="col-md-4">
+            <div class="service-card p-4 rounded">
+              <h5 class="text-info">
+                <i class="bi bi-brush"></i> Lembar Kerja
+              </h5>
+              <p>Dengan bantuan canva, microsoft word, dan quizizz.</p>
+              <a
+                href="https://drive.google.com/drive/folders/1rlOICIBDyG6LAjzIvzhBG_1ps6_gF3kw?usp=sharing"
+                >Lihat selengkapnya <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="service-card p-4 rounded">
+              <h5 class="text-info">
+                <i class="bi bi-phone"></i> Game Pembelajaran
+              </h5>
+              <p>
+                Dengan bantuan educaplay, bamboozle, wordwall, zepquiz, gimkit,
+                dan quizizz.
+              </p>
+              <a
+                href="https://drive.google.com/drive/folders/1qAgvxU2AZh9RaPJPM4qH6OMWzszf5Mia?usp=sharing"
+                >Lihat selengkapnya <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="service-card p-4 rounded">
+              <h5 class="text-info">
+                <i class="bi bi-laptop"></i> Desain Grafis
+              </h5>
+              <p>Dengan bantuan canva dan coreldraw.</p>
+              <a
+                href="https://drive.google.com/drive/folders/1tZA4tn94H7RxXTZrplUogTYLJl2YWP1J?usp=sharing"
+                >Lihat selengkapnya <i class="bi bi-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center text-white py-4 bg-dark">
+      © 2025 Mohamad Khaeruman — All Rights Reserved
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

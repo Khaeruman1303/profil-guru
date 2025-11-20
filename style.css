@@ -1,0 +1,274 @@
+/* Styling Global */
+:root {
+  --primary-color: #5d5dff; /* Warna aksen biru/ungu */
+  --background-color: #0c0e17; /* Biru tua */
+  --text-color: #ffffff;
+  --secondary-text: #aaaaaa;
+  --font-family: "Poppins", sans-serif; /* Ganti dengan font yang digunakan */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li a {
+  color: var(--text-color);
+  text-decoration: none;
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+.cta-btn {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  padding: 10px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Hero Section Styling (Menggunakan Flexbox) */
+/* Hero selalu memenuhi tinggi layar */
+.hero {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Saat pertama dibuka: body tidak bisa di-scroll */
+body.lock-scroll {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 5%;
+  gap: 50px; /* Jarak antara konten dan gambar */
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.hero-content h1 span {
+  color: var(--primary-color);
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  /* Tambahkan styling untuk efek bola/lingkaran di sekitar gambar */
+}
+body {
+  background-color: #0b1a2b;
+  color: #d5d5d5;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+.hero {
+  padding: 100px 0;
+  background: radial-gradient(circle at left, #0f2b45, #0b1a2b);
+}
+
+.project-card,
+.service-card {
+  background-color: #112233;
+  transition: 0.3s;
+}
+
+.project-card:hover,
+.service-card:hover {
+  transform: translateY(-5px);
+  background-color: #162a40;
+}
+
+footer {
+  font-size: 14px;
+  border-top: 1px solid #222;
+}
+
+.article-wrapper {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px 28px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.75;
+  color: #1f2937;
+}
+
+.article-wrapper h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  margin-bottom: 24px;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.article-wrapper p {
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+}
+
+.article-wrapper .highlight {
+  background: #f3f8ff;
+  border-left: 4px solid #3b82f6;
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+@media (max-width: 600px) {
+  .article-wrapper {
+    padding: 18px;
+    margin: 20px;
+  }
+  .article-wrapper h1 {
+    font-size: 1.5rem;
+  }
+}
+
+.article-wrapper .achievement {
+  background: #f3f8ff;
+  border-left: 4px solid #3b82f6;
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ====== NIGHT SKY BACKGROUND ====== */
+body {
+  background: radial-gradient(circle at top, #0e1a2b, #000);
+  overflow-x: hidden;
+}
+
+/* ====== SHOOTING STARS WRAPPER ====== */
+.night-sky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* ====== SHOOTING STAR STYLE ====== */
+.shooting-star {
+  position: absolute;
+  top: -10px;
+  left: calc(100% * var(--random-x));
+  width: 2px;
+  height: 80px;
+  background: linear-gradient(white, rgba(255, 255, 255, 0));
+  border-radius: 50%;
+  animation: shooting 3s linear infinite;
+  opacity: 0.7;
+}
+
+/* Random positions for each star */
+.shooting-star:nth-child(1) {
+  --random-x: 0.1;
+  animation-delay: 1s;
+}
+.shooting-star:nth-child(2) {
+  --random-x: 0.3;
+  animation-delay: 3s;
+}
+.shooting-star:nth-child(3) {
+  --random-x: 0.6;
+  animation-delay: 5s;
+}
+.shooting-star:nth-child(4) {
+  --random-x: 0.8;
+  animation-delay: 7s;
+}
+.shooting-star:nth-child(5) {
+  --random-x: 0.4;
+  animation-delay: 9s;
+}
+
+/* ====== SHOOTING STAR ANIMATION ====== */
+@keyframes shooting {
+  0% {
+    transform: translateY(0) translateX(0) rotate(45deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(600px) translateX(-300px) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+/* ====== SOFT GLOW TEXT ====== */
+h1,
+h2,
+h3,
+.text-info,
+p {
+  text-shadow: 0 0 15px rgba(0, 153, 255, 0.3);
+}
+
+/* ====== BUTTON GLOW ====== */
+.btn-primary {
+  box-shadow: 0 0 15px rgba(0, 162, 255, 0.7);
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 25px rgba(0, 162, 255, 1);
+}
+
+/* Card glowing effect */
+.service-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(0, 153, 255, 0.4);
+}
